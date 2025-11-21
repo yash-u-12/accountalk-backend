@@ -1,0 +1,354 @@
+{
+  "products": [
+    {
+      "id": 1,
+      "name": "Bingo",
+      "category": "Snaks",
+      "unitPrice": 10,
+      "stock": 8,
+      "note": null,
+      "createdAt": "2025-11-12T16:06:49.724Z"
+    },
+    {
+      "id": 2,
+      "name": "Melody",
+      "category": "Chocolate",
+      "unitPrice": 1,
+      "stock": 10,
+      "note": null,
+      "createdAt": "2025-11-12T16:10:32.268Z"
+    },
+    {
+      "id": 3,
+      "name": "maggie",
+      "category": "noodels",
+      "unitPrice": 13,
+      "stock": 6,
+      "note": null,
+      "createdAt": "2025-11-12T16:35:16.733Z"
+    },
+    {
+      "id": 4,
+      "name": "dairymilk",
+      "category": "chocolate",
+      "unitPrice": 10,
+      "stock": 6,
+      "note": null,
+      "createdAt": "2025-11-12T17:25:26.532Z"
+    },
+    {
+      "id": 5,
+      "name": "munch",
+      "category": "snack",
+      "unitPrice": 5,
+      "stock": 6,
+      "note": null,
+      "createdAt": "2025-11-12T18:28:52.184Z"
+    },
+    {
+      "id": 6,
+      "name": "eggs",
+      "category": null,
+      "unitPrice": 7,
+      "stock": 32,
+      "note": null,
+      "createdAt": "2025-11-13T06:54:00.370Z"
+    },
+    {
+      "id": 7,
+      "name": "shampoo",
+      "category": "soap",
+      "unitPrice": 5,
+      "stock": 8,
+      "note": null,
+      "createdAt": "2025-11-13T07:07:32.438Z"
+    }
+  ],
+  "sales": [
+    {
+      "id": 1,
+      "productId": 1,
+      "productName": "Bingo",
+      "quantity": 2,
+      "unitPrice": 10,
+      "total": 20,
+      "note": null,
+      "source": "manual",
+      "saleDate": "2025-11-12",
+      "createdAt": "2025-11-12T16:07:02.951Z"
+    },
+    {
+      "id": 2,
+      "productId": 2,
+      "productName": "Melody",
+      "quantity": 3,
+      "unitPrice": 1,
+      "total": 3,
+      "note": null,
+      "source": "manual",
+      "saleDate": "2025-11-12",
+      "createdAt": "2025-11-12T16:10:57.474Z"
+    },
+    {
+      "id": 3,
+      "productId": 1,
+      "productName": "Bingo",
+      "quantity": 2,
+      "unitPrice": 10,
+      "total": 20,
+      "note": null,
+      "source": "manual",
+      "saleDate": "2025-11-12",
+      "createdAt": "2025-11-12T16:32:00.829Z"
+    },
+    {
+      "id": 4,
+      "productId": 3,
+      "productName": "maggie",
+      "quantity": 1,
+      "unitPrice": 13,
+      "total": 13,
+      "note": null,
+      "source": "manual",
+      "saleDate": "2025-11-12",
+      "createdAt": "2025-11-12T16:35:32.916Z"
+    },
+    {
+      "id": 5,
+      "productId": 3,
+      "productName": "maggie",
+      "quantity": 2,
+      "unitPrice": 13,
+      "total": 26,
+      "note": null,
+      "source": "manual",
+      "saleDate": "2025-11-12",
+      "createdAt": "2025-11-12T16:38:50.373Z"
+    },
+    {
+      "id": 6,
+      "productId": 3,
+      "productName": "maggie",
+      "quantity": 9,
+      "unitPrice": 13,
+      "total": 117,
+      "note": null,
+      "source": "manual",
+      "saleDate": "2025-11-11",
+      "createdAt": "2025-11-12T17:21:09.843Z"
+    },
+    {
+      "id": 7,
+      "productId": 1,
+      "productName": "Bingo",
+      "quantity": 1,
+      "unitPrice": 10,
+      "total": 10,
+      "note": null,
+      "source": "manual",
+      "saleDate": "2025-11-11",
+      "createdAt": "2025-11-12T17:23:39.460Z"
+    },
+    {
+      "id": 8,
+      "productId": 3,
+      "productName": "maggie",
+      "quantity": 1,
+      "unitPrice": 13,
+      "total": 13,
+      "note": null,
+      "source": "manual",
+      "saleDate": "2025-11-11",
+      "createdAt": "2025-11-12T17:24:23.859Z"
+    },
+    {
+      "id": 9,
+      "productId": 4,
+      "productName": "dairymilk",
+      "quantity": 2,
+      "unitPrice": 10,
+      "total": 20,
+      "note": null,
+      "source": "manual",
+      "saleDate": "2025-11-12",
+      "createdAt": "2025-11-12T17:25:34.205Z"
+    },
+    {
+      "id": 10,
+      "productId": 3,
+      "productName": "maggie",
+      "quantity": 1,
+      "unitPrice": 13,
+      "total": 13,
+      "note": null,
+      "source": "manual",
+      "saleDate": "2025-11-12",
+      "createdAt": "2025-11-12T17:28:25.062Z"
+    },
+    {
+      "id": 11,
+      "productId": 4,
+      "productName": "dairymilk",
+      "quantity": 4,
+      "unitPrice": 10,
+      "total": 40,
+      "note": null,
+      "source": "manual",
+      "saleDate": "2025-11-12",
+      "createdAt": "2025-11-12T17:30:10.671Z"
+    },
+    {
+      "id": 12,
+      "productId": 2,
+      "productName": "Melody",
+      "quantity": 1,
+      "unitPrice": 1,
+      "total": 1,
+      "note": null,
+      "source": "manual",
+      "saleDate": "2025-11-12",
+      "createdAt": "2025-11-12T18:23:56.941Z"
+    },
+    {
+      "id": 13,
+      "productId": 2,
+      "productName": "Melody",
+      "quantity": 1,
+      "unitPrice": 1,
+      "total": 1,
+      "note": null,
+      "source": "manual",
+      "saleDate": "2025-11-12",
+      "createdAt": "2025-11-12T18:24:23.724Z"
+    },
+    {
+      "id": 14,
+      "productId": 1,
+      "productName": "Bingo",
+      "quantity": 1,
+      "unitPrice": 10,
+      "total": 10,
+      "note": null,
+      "source": "manual",
+      "saleDate": "2025-11-12",
+      "createdAt": "2025-11-12T18:27:12.709Z"
+    },
+    {
+      "id": 15,
+      "productId": 5,
+      "productName": "munch",
+      "quantity": 5,
+      "unitPrice": 5,
+      "total": 25,
+      "note": null,
+      "source": "manual",
+      "saleDate": "2025-11-12",
+      "createdAt": "2025-11-12T18:29:14.811Z"
+    },
+    {
+      "id": 16,
+      "productId": 5,
+      "productName": "munch",
+      "quantity": 5,
+      "unitPrice": 5,
+      "total": 25,
+      "note": null,
+      "source": "manual",
+      "saleDate": "2025-11-12",
+      "createdAt": "2025-11-12T18:29:36.583Z"
+    },
+    {
+      "id": 17,
+      "productId": 4,
+      "productName": "dairymilk",
+      "quantity": 1,
+      "unitPrice": 10,
+      "total": 10,
+      "note": null,
+      "source": "manual",
+      "saleDate": "2025-11-13",
+      "createdAt": "2025-11-13T02:59:40.240Z"
+    },
+    {
+      "id": 18,
+      "productId": 1,
+      "productName": "Bingo",
+      "quantity": 1,
+      "unitPrice": 10,
+      "total": 10,
+      "note": null,
+      "source": "manual",
+      "saleDate": "2025-11-13",
+      "createdAt": "2025-11-13T06:52:37.849Z"
+    },
+    {
+      "id": 19,
+      "productId": 5,
+      "productName": "munch",
+      "quantity": 4,
+      "unitPrice": 5,
+      "total": 20,
+      "note": null,
+      "source": "manual",
+      "saleDate": "2025-11-13",
+      "createdAt": "2025-11-13T06:53:08.165Z"
+    },
+    {
+      "id": 20,
+      "productId": 6,
+      "productName": "eggs",
+      "quantity": 8,
+      "unitPrice": 7,
+      "total": 56,
+      "note": null,
+      "source": "manual",
+      "saleDate": "2025-11-13",
+      "createdAt": "2025-11-13T06:54:18.471Z"
+    },
+    {
+      "id": 21,
+      "productId": 4,
+      "productName": "dairymilk",
+      "quantity": 1,
+      "unitPrice": 10,
+      "total": 10,
+      "note": null,
+      "source": "manual",
+      "saleDate": "2025-11-13",
+      "createdAt": "2025-11-13T07:06:03.420Z"
+    },
+    {
+      "id": 22,
+      "productId": 7,
+      "productName": "shampoo",
+      "quantity": 2,
+      "unitPrice": 5,
+      "total": 10,
+      "note": null,
+      "source": "manual",
+      "saleDate": "2025-11-13",
+      "createdAt": "2025-11-13T07:09:22.457Z"
+    },
+    {
+      "id": 23,
+      "productId": 4,
+      "productName": "dairymilk",
+      "quantity": 1,
+      "unitPrice": 10,
+      "total": 10,
+      "note": null,
+      "source": "manual",
+      "saleDate": "2025-11-21",
+      "createdAt": "2025-11-21T02:18:46.069Z"
+    }
+  ],
+  "meta": {
+    "lastProductId": 7,
+    "lastSaleId": 23,
+    "bestProductsByDate": {
+      "2025-11-12": "munch",
+      "2025-11-13": "eggs",
+      "2025-11-21": "dairymilk"
+    }
+  }
+}
